@@ -1,0 +1,4 @@
+Criei um sistema simples de gerenciamento de tarefas, seguindo estritamente os seguintes passos:
+1 - Esse sistema deve ter uma classe chamada "Tarefa" com propriedades Descrição, Prioridade (enum) e Status (enum).
+2 - Ter uma classe "ListaDeTarefas" que armazene uma lista de tarefas.
+3 - Criar uma classe responsável por realizar as operações de "adicionar tarefas à lista", "listar todas as tarefas", "marcar uma tarefa como concluída" e "filtrar apenas as tarefas concluídas".
